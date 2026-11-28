@@ -27,6 +27,10 @@ This independent study compares five classification models for personal credit d
 
 Revolving credit utilization, number of dependents, and prior delinquency behavior were among the most informative features. The model comparison also shows the operational tension in default screening: identifying more future defaults can increase the number of low-risk borrowers flagged for review.
 
+## Conclusion
+
+No single model dominated every business criterion. Random forest provided the strongest ranking performance and high default recall, while LightGBM produced the best reported F1 among the compared boosted and baseline models. The practical conclusion is therefore threshold- and cost-dependent: a lender should select a model and operating point according to the relative cost of missed defaults, unnecessary manual review, and inappropriate rejection of lower-risk applicants rather than maximizing accuracy alone.
+
 ## Repository contents
 
 ```text
