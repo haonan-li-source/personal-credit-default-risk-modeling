@@ -6,6 +6,10 @@ This independent study compares five classification models for personal credit d
 
 **Publication:** Haonan Li, "Comparative Study of Personal Credit Default Risk Prediction Based on Different Machine Learning Models," *ITM Web of Conferences* 80, 01016 (2025). [DOI: 10.1051/itmconf/20258001016](https://doi.org/10.1051/itmconf/20258001016)
 
+![Recall F1 and ROC-AUC for the five credit-default models](docs/model-comparison.png)
+
+*Visualization of the common-test-set results reported in Table 1 of the published paper. Accuracy is omitted from the figure because defaults represent only 6.68% of records; the README table below retains the headline model results.*
+
 ## Study design
 
 - Approximately 150,000 borrower records and 10 credit or demographic features.

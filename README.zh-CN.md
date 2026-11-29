@@ -6,6 +6,10 @@
 
 **论文：**Haonan Li, “Comparative Study of Personal Credit Default Risk Prediction Based on Different Machine Learning Models,” *ITM Web of Conferences* 80, 01016 (2025)。[DOI: 10.1051/itmconf/20258001016](https://doi.org/10.1051/itmconf/20258001016)
 
+![五类信用违约模型的召回率、F1 与 ROC-AUC](docs/model-comparison.png)
+
+*根据已发表论文表 1 的共同测试集结果绘制。由于违约样本仅占 6.68%，图中不使用准确率作为核心比较指标；下方表格继续保留主要模型结果。*
+
 ## 研究设计
 
 - 约 15 万条借款人记录和 10 个信用或人口统计特征。
