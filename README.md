@@ -21,15 +21,25 @@ This independent study compares five classification models for personal credit d
 
 ## Main results
 
-| Model/result | Value |
-|---|---:|
-| Random forest ROC-AUC | 0.8391 |
-| Random forest recall | 0.6858 |
-| LightGBM precision | 0.2685 |
-| LightGBM F1 | 0.3557 |
-| LightGBM F1 improvement over logistic regression | approximately 54% relative |
+All five models were evaluated on the same held-out test set:
 
-Revolving credit utilization, number of dependents, and prior delinquency behavior were among the most informative features. The model comparison also shows the operational tension in default screening: identifying more future defaults can increase the number of low-risk borrowers flagged for review.
+| Model | Accuracy | Precision | Recall | F1 | ROC-AUC |
+|---|---:|---:|---:|---:|---:|
+| Logistic regression | 0.7257 | 0.1422 | 0.6165 | 0.2310 | 0.7372 |
+| Decision tree | 0.8581 | 0.2382 | 0.5107 | 0.3249 | 0.7953 |
+| Random forest | 0.8149 | 0.2184 | **0.6858** | 0.3312 | **0.8391** |
+| XGBoost | **0.8755** | 0.2650 | 0.4863 | 0.3431 | 0.8182 |
+| LightGBM | 0.8725 | **0.2685** | 0.5267 | **0.3557** | 0.8312 |
+
+Random forest produced the strongest ranking performance and default recall, while LightGBM produced the best precision and F1. LightGBM's F1 was approximately 54% higher than the logistic-regression result, but that improvement did not make it the best choice for every operating objective.
+
+## Model interpretation
+
+![Random forest feature importance](docs/random-forest-feature-importance.png)
+
+![LightGBM feature importance](docs/lightgbm-feature-importance.png)
+
+Revolving credit utilization ranked first in the random-forest analysis, while number of dependents ranked first in the LightGBM analysis. Prior 30–59-day and 90-day delinquency behavior was also important in both models. Because these are model-based importance measures rather than causal effects, they indicate which variables informed predictions, not how changing a variable would change default risk.
 
 ## Conclusion
 
@@ -42,7 +52,7 @@ data/        source-data access and field notes
 docs/        code-availability and metric notes
 ```
 
-The raw borrower data are not redistributed. The original publication code is not included in this repository, so the DOI article is the authoritative record of the reported experiment. Any future public reproduction will be identified as a separate implementation and checked against the published tables.
+The raw borrower data are not redistributed. [`data/README.md`](data/README.md) links the original public source and documents the target and ten features. The original publication code is not included in this repository, so the DOI article is the authoritative record of the reported experiment. Any future public reproduction will be identified as a separate implementation and checked against the published tables.
 
 ## My role
 
