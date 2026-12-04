@@ -35,9 +35,11 @@ Random forest produced the strongest ranking performance and default recall, whi
 
 ## Model interpretation
 
-![Random forest feature importance](docs/random-forest-feature-importance.png)
-
-![LightGBM feature importance](docs/lightgbm-feature-importance.png)
+<p align="center">
+  <img src="docs/random-forest-feature-importance.png" alt="Random forest feature importance" width="47%">
+  <img src="docs/lightgbm-feature-importance.png" alt="LightGBM feature importance" width="47%">
+</p>
+<p align="center"><sub><strong>Left:</strong> Random forest &nbsp; · &nbsp; <strong>Right:</strong> LightGBM</sub></p>
 
 Revolving credit utilization ranked first in the random-forest analysis, while number of dependents ranked first in the LightGBM analysis. Prior 30–59-day and 90-day delinquency behavior was also important in both models. Because these are model-based importance measures rather than causal effects, they indicate which variables informed predictions, not how changing a variable would change default risk.
 

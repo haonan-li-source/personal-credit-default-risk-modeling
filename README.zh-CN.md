@@ -35,9 +35,11 @@
 
 ## 模型解释
 
-![随机森林特征重要性](docs/random-forest-feature-importance.png)
-
-![LightGBM 特征重要性](docs/lightgbm-feature-importance.png)
+<p align="center">
+  <img src="docs/random-forest-feature-importance.png" alt="随机森林特征重要性" width="47%">
+  <img src="docs/lightgbm-feature-importance.png" alt="LightGBM 特征重要性" width="47%">
+</p>
+<p align="center"><sub><strong>左图：</strong>随机森林 &nbsp; · &nbsp; <strong>右图：</strong>LightGBM</sub></p>
 
 循环信用额度利用率在随机森林中排名第一，家庭成员数量在 LightGBM 中排名第一；30–59 天和 90 天逾期记录在两类模型中也较重要。这些结果是模型特征重要性，而不是因果效应，只能说明哪些变量参与了预测，不能说明改变某个变量会直接改变违约风险。
 
