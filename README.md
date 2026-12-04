@@ -49,7 +49,7 @@ No single model dominated every business criterion. Random forest provided the s
 
 ```text
 data/        source-data access and field notes
-docs/        code-availability and metric notes
+docs/        model-comparison and feature-importance figures
 ```
 
 [`data/README.md`](data/README.md) links the public data source and documents the target and ten borrower-level features. The DOI article records the full study design, model comparison, and reported results.
