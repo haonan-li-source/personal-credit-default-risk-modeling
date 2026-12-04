@@ -52,7 +52,7 @@ data/        source-data access and field notes
 docs/        code-availability and metric notes
 ```
 
-The raw borrower data are not redistributed. [`data/README.md`](data/README.md) links the original public source and documents the target and ten features. The original publication code is not included in this repository, so the DOI article is the authoritative record of the reported experiment. Any future public reproduction will be identified as a separate implementation and checked against the published tables.
+[`data/README.md`](data/README.md) links the public data source and documents the target and ten borrower-level features. The DOI article records the full study design, model comparison, and reported results.
 
 ## My role
 

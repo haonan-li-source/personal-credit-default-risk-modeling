@@ -1,6 +1,6 @@
 # Data access
 
-Raw borrower records are not redistributed in this repository. The study used the public [Give Me Some Credit competition dataset](https://www.kaggle.com/c/GiveMeSomeCredit). Users should obtain the data from its original distribution channel and follow the current terms of use.
+The study used the public [Give Me Some Credit competition dataset](https://www.kaggle.com/c/GiveMeSomeCredit).
 
 The model target is `SeriousDlqin2yrs`, indicating serious delinquency within two years. The analysis uses the following 10 borrower-level credit and demographic features after excluding the row identifier:
 
@@ -17,5 +17,5 @@ The model target is `SeriousDlqin2yrs`, indicating serious delinquency within tw
 | `NumberOfTime60-89DaysPastDueNotWorse` | Count of 60–89-day past-due events |
 | `NumberOfDependents` | Reported number of dependents |
 
-The published study used median imputation for missing income and dependent counts, capped extreme delinquency counts, corrected implausible ages, and applied SMOTE only after the training, validation, and test split. These notes describe the published workflow; they are not a replacement for the unavailable original analysis code.
+The published study used median imputation for missing income and dependent counts, capped extreme delinquency counts, corrected implausible ages, and applied SMOTE only after the training, validation, and test split.
 

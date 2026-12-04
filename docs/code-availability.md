@@ -1,6 +1,4 @@
-# Code availability
+# Study record
 
-The original analysis code used for the published article is not included in this repository. The publication DOI is the authoritative record for the study design and reported results.
-
-If a public reproduction is added later, it will be clearly labeled as a separate implementation and checked against the article's model-comparison tables.
+The publication DOI records the study design and reported results. This repository supplements the article with data-source, feature, and metric documentation.
 
